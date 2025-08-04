@@ -1,0 +1,29 @@
+# Nmap 7.95 scan initiated Mon Aug  4 17:15:59 2025 as: /usr/lib/nmap/nmap -sS -sV -Pn -oN local_network_scan.txt 192.168.81.131/24
+Nmap scan report for 192.168.81.1 (192.168.81.1)
+Host is up (0.0011s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT    STATE SERVICE VERSION
+135/tcp open  msrpc   Microsoft Windows RPC
+MAC Address: 00:50:56:C0:00:08 (VMware)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for 192.168.81.2 (192.168.81.2)
+Host is up (0.00065s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  PowerDNS Recursor 4.8.8
+MAC Address: 00:50:56:E7:83:33 (VMware)
+
+Nmap scan report for 192.168.81.254 (192.168.81.254)
+Host is up (0.0013s latency).
+All 1000 scanned ports on 192.168.81.254 (192.168.81.254) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:FD:4F:8A (VMware)
+
+Nmap scan report for 192.168.81.131 (192.168.81.131)
+Host is up (0.000022s latency).
+All 1000 scanned ports on 192.168.81.131 (192.168.81.131) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Aug  4 17:16:14 2025 -- 256 IP addresses (4 hosts up) scanned in 15.21 seconds
